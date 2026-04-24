@@ -1,0 +1,1 @@
+# gmap-removed-rating-fix
